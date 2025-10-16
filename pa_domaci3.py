@@ -418,3 +418,5 @@ def gaussian_blur1(image_array, sigma=5):
 from PIL import Image
 img = Image.fromarray(blurovana.astype(np.uint8))
 img.save("blurovana.jpg")  # Čuvanje slike
+
+print("izmena")
