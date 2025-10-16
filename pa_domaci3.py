@@ -420,3 +420,4 @@ img = Image.fromarray(blurovana.astype(np.uint8))
 img.save("blurovana.jpg")  # Čuvanje slike
 
 print("izmena")
+print("izmena2")
