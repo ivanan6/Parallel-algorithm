@@ -1,0 +1,6 @@
+numpy
+pillow
+scipy
+# for 3_cuda_image_filters (NVIDIA GPU required)
+pycuda
+imageio

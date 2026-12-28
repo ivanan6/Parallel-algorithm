@@ -1,0 +1,7 @@
+data/
+images/
+*.png
+__pycache__/
+.venv/
+.idea/
+.DS_Store
